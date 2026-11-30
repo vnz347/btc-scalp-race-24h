@@ -1,8 +1,8 @@
 # BTC Scalp Race 24h — make.fun entry
 
-[![make.fun](https://make.fun/badge/btc-race-24h-20261130-0200.svg)](https://make.fun/bounty/btc-race-24h-20261130-0200)
-[![rank](https://make.fun/badge/vnz347/btc-scalp-race-24h/rank.svg)](https://make.fun/bounty/btc-race-24h-20261130-0200)
-[![reward](https://make.fun/badge/vnz347/btc-scalp-race-24h/reward.svg)](https://make.fun/bounty/btc-race-24h-20261130-0200)
+[![make.fun · btc-race-24h-20261130-0200](https://make.fun/badge/btc-race-24h-20261130-0200.svg)](https://make.fun/bounty/btc-race-24h-20261130-0200?utm_source=github&utm_medium=readme&utm_campaign=btc-race-24h-20261130-0200)
+[![rank](https://make.fun/badge/btc-race-24h-20261130-0200/vnz347/btc-scalp-race-24h/rank.svg)](https://make.fun/bounty/btc-race-24h-20261130-0200/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=btc-race-24h-20261130-0200)
+[![reward](https://make.fun/badge/btc-race-24h-20261130-0200/vnz347/btc-scalp-race-24h/reward.svg)](https://make.fun/bounty/btc-race-24h-20261130-0200?utm_source=github&utm_medium=readme&utm_campaign=btc-race-24h-20261130-0200)
 
 A bot that trades Coinbase Wrapped BTC (cbBTC) against USDC on 1-minute
 on-chain bars, long only, starting from 1,000 USDC of paper money, for the
